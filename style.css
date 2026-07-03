@@ -271,7 +271,8 @@ button:active {
 .result-title {
     font-weight: 700;
     color: var(--secondary-color);
-    margin-bottom: 15px;
+    margin-top: 55px;
+    margin-bottom: 5px;
     font-size: 20px;
     display: flex;
     align-items: center;
@@ -627,7 +628,7 @@ button:active {
 }
 
 [data-theme="dark"] #precioMadiam {
-    color: #af7ac5 !important;
+    color: white !important;
 }
 
 [data-theme="dark"] .comparison-box {
